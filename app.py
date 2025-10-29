@@ -3,7 +3,7 @@ import pickle
 import numpy as np
 
 # Load the trained K-Means model
-model = pickle.load(open('/Users/rehmankhan/Desktop/ kmean/myenv/kmeanmodel.pkl', 'rb'))
+model = pickle.load(open('kmeanmodel.pkl', 'rb'))
 
 # App Title and Description
 st.set_page_config(page_title="Customer Segmentation App", page_icon="🧍‍♂️")
